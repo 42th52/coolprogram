@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:sites.google.com)",
+      "WebFetch(domain:scholar.google.com)",
+      "Bash(git --version)",
+      "Bash(npm --version)",
+      "Bash(gh --version)",
+      "Bash(npx vercel *)",
+      "Bash(npx netlify *)",
+      "PowerShell(npx surge --version 2>&1; npx vercel --version 2>&1)",
+      "PowerShell(npx vercel whoami 2>&1)",
+      "PowerShell(head *)",
+      "PowerShell(ls \"C:\\\\Windows\\\\Fonts\\\\\" | Where-Object { $_.Name -match \"malgun|nanum|gothic|gulim|batang\" } | Select-Object Name)",
+      "PowerShell(ls \"C:\\\\Windows\\\\Fonts\\\\\" | Where-Object { $_.Name -match \"\\\\.ttf$|\\\\.otf$\" } | Select-Object -First 20 Name)",
+      "PowerShell(ls \"C:\\\\Users\\\\seung\\\\Desktop\\\\cursor\\\\web-resume\\\\jaegul-choo-cv.pdf\" | Select-Object Name, @{N='Size\\(KB\\)';E={[math]::Round\\($_.Length/1KB,1\\)}})",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Read(//c/Program Files \\(x86\\)/Google/Chrome/Application/**)"
+    ]
+  }
+}

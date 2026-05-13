@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 10pt;
+    color: #1a1a2e;
+    background: #fff;
+    width: 210mm;
+  }
+
+  /* ── Header ── */
+  .header {
+    background: #2c5f8a;
+    color: #fff;
+    padding: 22px 30px 0;
+  }
+  .header-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .header-name-ko { font-size: 22pt; font-weight: 700; line-height: 1; }
+  .header-name-en { font-size: 11pt; font-weight: 300; opacity: 0.75; margin-top: 4px; }
+  .header-right { text-align: right; font-size: 8pt; opacity: 0.85; line-height: 1.8; padding-top: 4px; }
+  .header-right strong { font-weight: 600; }
+
+  .metrics {
+    display: flex;
+    margin-top: 14px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 4px 4px 0 0;
+  }
+  .metric { flex: 1; text-align: center; padding: 6px 4px; border-right: 1px solid rgba(255,255,255,0.15); }
+  .metric:last-child { border-right: none; }
+  .metric-val { font-size: 10pt; font-weight: 700; }
+  .metric-label { font-size: 6.5pt; opacity: 0.65; margin-top: 1px; }
+
+  /* ── Body ── */
+  .body { padding: 18px 30px 24px; }
+
+  /* ── Section ── */
+  .section { margin-bottom: 16px; }
+  .section-title {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #2c5f8a;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #4a9eca;
+    padding-bottom: 3px;
+    margin-bottom: 10px;
+  }
+
+  /* ── Tags ── */
+  .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag {
+    font-size: 7.5pt;
+    color: #2c5f8a;
+    background: #dceef8;
+    border: 1px solid #4a9eca;
+    border-radius: 3px;
+    padding: 2px 8px;
+  }
+
+  /* ── Timeline ── */
+  .timeline { display: flex; flex-direction: column; gap: 7px; }
+  .tl-row { display: grid; grid-template-columns: 108px 1fr; gap: 10px; align-items: baseline; }
+  .tl-date { font-size: 8pt; color: #5a6a7a; }
+  .tl-title { font-size: 9.5pt; font-weight: 600; }
+  .tl-sub { font-size: 8.5pt; color: #5a6a7a; margin-top: 1px; }
+  .tl-detail { font-size: 7.5pt; color: #8a9aaa; font-style: italic; margin-top: 1px; }
+
+  /* ── Publications ── */
+  .pubs { display: flex; flex-direction: column; gap: 7px; }
+  .pub {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    border-left: 3px solid #4a9eca;
+    background: #f4f8fc;
+    border-radius: 0 4px 4px 0;
+    overflow: hidden;
+  }
+  .pub-badge {
+    background: #dceef8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 4px;
+    font-size: 8pt;
+    font-weight: 700;
+    color: #2c5f8a;
+    text-align: center;
+    line-height: 1.3;
+  }
+  .pub-body { padding: 7px 10px; }
+  .pub-title { font-size: 8.5pt; font-weight: 600; line-height: 1.35; }
+  .pub-meta { font-size: 7.5pt; color: #5a6a7a; margin-top: 3px; }
+
+  /* ── Awards ── */
+  .awards { display: flex; flex-direction: column; gap: 6px; }
+  .award { display: flex; gap: 8px; align-items: baseline; }
+  .award-bullet { color: #4a9eca; font-size: 10pt; line-height: 1; }
+  .award-title { font-size: 9pt; font-weight: 600; }
+  .award-desc { font-size: 8pt; color: #5a6a7a; margin-top: 1px; }
+
+  /* ── Two-column layout ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+  /* ── Footer ── */
+  .footer {
+    background: #2c5f8a;
+    color: rgba(255,255,255,0.6);
+    font-size: 7pt;
+    text-align: center;
+    padding: 8px 30px;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-top">
+    <div>
+      <div class="header-name-ko">주재걸</div>
+      <div class="header-name-en">Jaegul Choo</div>
+    </div>
+    <div class="header-right">
+      <strong>KAIST 김재철AI대학원 석좌교수</strong><br>
+      DAVIAN Lab · davian.kaist.ac.kr<br>
+      jchoo@kaist.ac.kr · +82-42-350-1813<br>
+      scholar.google.com/citations?user=GHJYsLEAAAAJ
+    </div>
+  </div>
+  <div class="metrics">
+    <div class="metric">
+      <div class="metric-val">19,920</div>
+      <div class="metric-label">총 피인용</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">52</div>
+      <div class="metric-label">h-index</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">173</div>
+      <div class="metric-label">i10-index</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">5,668</div>
+      <div class="metric-label">최고 논문 피인용 (StarGAN)</div>
+    </div>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="body">
+
+  <!-- Research Interests -->
+  <div class="section">
+    <div class="section-title">연구 분야</div>
+    <div class="tags">
+      <span class="tag">이미지·영상 생성</span>
+      <span class="tag">LLM 파인튜닝</span>
+      <span class="tag">검색 증강 생성 (RAG)</span>
+      <span class="tag">LLM 에이전트</span>
+      <span class="tag">Vision-Language-Action</span>
+      <span class="tag">음성·오디오 품질 향상</span>
+      <span class="tag">추천 시스템</span>
+      <span class="tag">Computer Vision</span>
+      <span class="tag">자연어 처리 (NLP)</span>
+    </div>
+  </div>
+
+  <!-- Education + Career: two columns -->
+  <div class="two-col">
+
+    <div class="section">
+      <div class="section-title">학력</div>
+      <div class="timeline">
+        <div class="tl-row">
+          <div class="tl-date">2013</div>
+          <div>
+            <div class="tl-title">Ph.D., CSE</div>
+            <div class="tl-sub">Georgia Institute of Technology</div>
+            <div class="tl-detail">지도: Prof. Haesun Park</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">2009</div>
+          <div>
+            <div class="tl-title">M.S., ECE</div>
+            <div class="tl-sub">Georgia Institute of Technology</div>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="tl-date">–</div>
+          <div>
+            <div class="tl-title">B.S., 전기·컴퓨터공학</div>
+            <div class="tl-sub">서울대학교</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-title">수상</div>
+      <div class="awards">
+        <div class="award">
+          <div class="award-bullet">▸</div>
+          <div>
+            <div class="award-title">IEEE VIS'20 10-Year Test-of-Time Award</div>
+            <div class="award-desc">시각 분석 인터랙티브 분류 선구적 연구</div>
+          </div>
+        </div>
+        <div class="award">
+          <div class="award-bullet">▸</div>
+          <div>
+            <div class="award-title">Best Paper Honorable Mention</div>
+            <div class="award-desc">SIGIR 2024</div>
+          </div>
+        </div>
+        <div class="award">
+          <div class="award-bullet">▸</div>
+          <div>
+            <div class="award-title">Best Student Paper Award</div>
+            <div class="award-desc">ICDM 2016</div>
+          </div>
+        </div>
+        <div class="award">
+          <div class="award-bullet">▸</div>
+          <div>
+            <div class="award-title">Outstanding Research Scientist Award</div>
+            <div class="award-desc">Georgia Tech 2015</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Career -->
+  <div class="section">
+    <div class="section-title">경력</div>
+    <div class="timeline">
+      <div class="tl-row">
+        <div class="tl-date">2025 – 현재</div>
+        <div>
+          <div class="tl-title">석좌교수 (KAIST-Endowed Chair Professor)</div>
+          <div class="tl-sub">김재철AI대학원, KAIST</div>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-date">2020 – 2025</div>
+        <div>
+          <div class="tl-title">부교수</div>
+          <div class="tl-sub">김재철AI대학원, KAIST</div>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-date">2019</div>
+        <div>
+          <div class="tl-title">부교수</div>
+          <div class="tl-sub">인공지능학과, 고려대학교</div>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-date">2015 – 2019</div>
+        <div>
+          <div class="tl-title">조교수</div>
+          <div class="tl-sub">컴퓨터공학과, 고려대학교</div>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-date">2011 – 2014</div>
+        <div>
+          <div class="tl-title">Research Scientist</div>
+          <div class="tl-sub">Georgia Institute of Technology, 미국</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publications -->
+  <div class="section">
+    <div class="section-title">주요 논문</div>
+    <div class="pubs">
+
+      <div class="pub">
+        <div class="pub-badge">5,668<br>citations</div>
+        <div class="pub-body">
+          <div class="pub-title">StarGAN: Unified Generative Adversarial Networks for Multi-Domain Image-to-Image Translation</div>
+          <div class="pub-meta">Y. Choi, M. Choi, M. Kim, J.W. Ha, S. Kim, <strong>J. Choo</strong> · CVPR 2018</div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <div class="pub-badge">1,469<br>citations</div>
+        <div class="pub-body">
+          <div class="pub-title">Reversible Instance Normalization for Accurate Time-Series Forecasting Against Distribution Shift</div>
+          <div class="pub-meta"><strong>J. Choo</strong> et al. · ICLR 2021</div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <div class="pub-badge">506<br>citations</div>
+        <div class="pub-body">
+          <div class="pub-title">VITON-HD: High-Resolution Virtual Try-On via Misalignment-Aware Normalization</div>
+          <div class="pub-meta"><strong>J. Choo</strong> et al. · CVPR 2021</div>
+        </div>
+      </div>
+
+      <div class="pub">
+        <div class="pub-badge">488<br>citations</div>
+        <div class="pub-body">
+          <div class="pub-title">RobustNet: Improving Domain Generalization in Urban-Scene Segmentation via Instance Selective Whitening</div>
+          <div class="pub-meta"><strong>J. Choo</strong> et al. · CVPR 2021</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  공개 정보를 바탕으로 학습 목적으로 제작된 문서입니다 · davian.kaist.ac.kr · jchoo@kaist.ac.kr
+</div>
+
+</body>
+</html>
