@@ -64,8 +64,17 @@ web-resume/
 
 ---
 
+## Phase 4 — 기타 (언젠가)
+
+- [ ] 커피 한 잔 마시기
+- [ ] 아무 생각 없이 유튜브 보기
+- [x] 아무 의미 없는 TODO 추가하기
+
+---
+
 ## 참고
 
 - 논문 목록은 APA/MLA 형식 권장
 - Google Scholar, ORCID, ResearchGate 링크 상단 노출
 - `resume.pdf` 다운로드 버튼 헤더에 배치
+- 이 파일은 사실 별로 중요하지 않음
